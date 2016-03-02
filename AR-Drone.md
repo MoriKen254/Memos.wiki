@@ -17,6 +17,7 @@
  - [tum-vision/autonavx_web](https://github.com/tum-vision/autonavx_web)
 - [Visual Navigation for Flying Robots class material](http://vision.in.tum.de/teaching/ss2013/visnav2013)
  - Very very very good material!!!!!!
+- [Quadrotor Modeling and Control](http://www.cs.cmu.edu/afs/cs.cmu.edu/academic/class/16311/www/s15/syllabus/ppp/Lec08-Control3.pdf)
 
 ## Simulators
 - [Quad-Sim](http://www.mathworks.com/matlabcentral/fileexchange/48053-quad-sim?s_eid=PSM_9704)
