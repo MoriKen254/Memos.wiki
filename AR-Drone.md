@@ -11,6 +11,7 @@
 - [A.R Drone Vision-Guided Searching](http://eprints.usq.edu.au/24666/1/Long_2013.pdf)
 - [AR. Drone を用いた自律型観測システムの最適制御](http://www.yc.tcu.ac.jp/~cisj/15/assets/15_09.pdf)
 - [Control of a Quadrotor Helicopter Using Visual Feedback ](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.102.878&rep=rep1&type=pdf)
+- [Object tracking by a flying drone](https://is.cuni.cz/webapps/zzp/download/130140693/?lang=cs)
 
 ## Course
 - [Autonomous Navigation for Flying Robots](https://www.edx.org/course/autonomous-navigation-flying-robots-tumx-autonavx-0#!)
