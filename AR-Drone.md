@@ -12,11 +12,15 @@
 - [AR. Drone を用いた自律型観測システムの最適制御](http://www.yc.tcu.ac.jp/~cisj/15/assets/15_09.pdf)
 - [Control of a Quadrotor Helicopter Using Visual Feedback ](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.102.878&rep=rep1&type=pdf)
 
+## Course
+- [Autonomous Navigation for Flying Robots](https://www.edx.org/course/autonomous-navigation-flying-robots-tumx-autonavx-0#!)
+ - [tum-vision/autonavx_web](https://github.com/tum-vision/autonavx_web)
+- [Visual Navigation for Flying Robots class material](http://vision.in.tum.de/teaching/ss2013/visnav2013)
+ - Very very very good material!!!!!!
+
 ## Simulators
 - [Quad-Sim](http://www.mathworks.com/matlabcentral/fileexchange/48053-quad-sim?s_eid=PSM_9704)
 - [ardrone_autonomy](https://github.com/AutonomyLab/ardrone_autonomy)
 - [Interactive Exercises and Quadrotor Simulator](http://vision.in.tum.de/teaching/ss2014/autonavx)
  - [On Browser](http://autonav.in.tum.de/autonavx_demo/test.html)
-- [Visual Navigation for Flying Robots class material](http://vision.in.tum.de/teaching/ss2013/visnav2013)
- - Very very very good material!!!!!!
 - [AR Drone でPTAM](http://d.hatena.ne.jp/kenbell1988/20151129/1448796041)
